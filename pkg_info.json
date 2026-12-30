@@ -1,0 +1,8 @@
+{
+  "filename": "pd.2006.07.18.mm8.refseq.promoter_0.99.3.tar.gz",
+  "maintainer": "Martin Aryee <aryee@jhu.edu>",
+  "package": "pd.2006.07.18.mm8.refseq.promoter",
+  "source_ver": "src/contrib/pd.2006.07.18.mm8.refseq.promoter_0.99.3.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/pd.2006.07.18.mm8.refseq.promoter_0.99.3.tar.gz",
+  "version": "0.99.3"
+}
